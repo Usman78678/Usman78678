@@ -8,19 +8,19 @@ If there’s a system to build, deploy, or optimize—chances are I’m already 
 
 Primary stack
 
-## ☁️ AWS | Azure
+ ☁️ AWS | Azure
 
-## 🐳 Docker | Kubernetes
+ 🐳 Docker | Kubernetes
 
-## ⚙️ Terraform | CloudFormation | Ansible
+ ⚙️ Terraform | CloudFormation | Ansible
 
-## 🔁 CI/CD (GitHub Actions, Jenkins)
+ 🔁 CI/CD (GitHub Actions, Jenkins)
 
-## 🐧 Linux | Bash | Python (scripting)
+ 🐧 Linux | Bash | Python (scripting)
 
-## I focus on infrastructure automation, monitoring, security, and cost optimization.
+ I focus on infrastructure automation, monitoring, security, and cost optimization.
 
-## I’ve worked on enterprise-scale projects (including banking systems) and enjoy turning complex requirements into stable production systems.
+ I’ve worked on enterprise-scale projects (including banking systems) and enjoy turning complex requirements into stable production systems.
 
 Fun facts:
 - I love travelling by bike and long rides
