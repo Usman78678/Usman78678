@@ -1,16 +1,27 @@
 ## Hi there 👋
+I’m Usman
 
-<!--
-**Usman78678/Usman78678** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I’m a DevOps & Cloud Engineer working with AWS and Azure, currently at Wipro.
+I enjoy designing, automating, and scaling reliable cloud infrastructure.
 
-Here are some ideas to get you started:
+If there’s a system to build, deploy, or optimize—chances are I’m already working on it 🚀
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Primary stack
+
+## ☁️ AWS | Azure
+
+## 🐳 Docker | Kubernetes
+
+## ⚙️ Terraform | CloudFormation | Ansible
+
+## 🔁 CI/CD (GitHub Actions, Jenkins)
+
+## 🐧 Linux | Bash | Python (scripting)
+
+## I focus on infrastructure automation, monitoring, security, and cost optimization.
+
+## I’ve worked on enterprise-scale projects (including banking systems) and enjoy turning complex requirements into stable production systems.
+
+Fun facts:
+- I love travelling by bike and long rides
+- I enjoy building things and learning by doing
